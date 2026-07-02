@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Design tokens (palette, fonts, game-ish theme) will be added
+   when we design the Hero section in the next step. */
+
+body {
+  margin: 0;
+}
