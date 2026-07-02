@@ -10,7 +10,7 @@ export const profile = {
   phone: "+91 7635916542",
   github: "https://github.com/gdivya29-06",
   linkedin: "https://www.linkedin.com/in/gummala-divya-92388b371/",
-  resumeUrl: "/portfolio/Divya_Resume.pdf",
+  resumeUrl: "/divya-portfolio/Divya_Resume.pdf",
   bio: "I'm a Computer Science student specializing in Artificial Intelligence and Machine Learning with a passion for building modern, user-centric web applications. I enjoy developing full-stack projects using React, Python, and FastAPI while exploring AI technologies to solve real-world problems. Currently seeking Software Engineering and Frontend/Full Stack internship opportunities where I can contribute, learn, and grow as a developer.",
 }
 
