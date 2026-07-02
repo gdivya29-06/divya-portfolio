@@ -2,6 +2,7 @@ import Hero from "./components/sections/Hero"
 import About from "./components/sections/About"
 import Skills from "./components/sections/Skills"
 import Projects from "./components/sections/Projects"
+import Timeline from "./components/sections/Timeline"
 
 function App() {
   return (
@@ -10,7 +11,8 @@ function App() {
       <About />
       <Skills />
       <Projects />
-      {/* Next up: Timeline (Journey), Contact */}
+      <Timeline />
+      {/* Next up: Contact */}
     </main>
   )
 }
