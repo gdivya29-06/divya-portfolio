@@ -1,11 +1,13 @@
 import Hero from "./components/sections/Hero"
+import About from "./components/sections/About"
 
 function App() {
   return (
     <main>
       <Hero />
-      {/* Next up: About (Character Stats), Skills (Skill Tree),
-          Projects (Completed Quests), Timeline (Journey), Contact */}
+      <About />
+      {/* Next up: Skills (Skill Tree), Projects (Completed Quests),
+          Timeline (Journey), Contact */}
     </main>
   )
 }

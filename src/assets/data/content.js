@@ -172,6 +172,29 @@ export const timeline = [
   },
 ]
 
+export const characterClass = {
+  race: "Human Developer",
+  class: "Full-Stack Mage · AI Specialization",
+  guild: "SRM Institute of Science and Technology",
+  alignment: "Chaotic Good Builder",
+}
+
+// Playful ability-score framing of real strengths (out of 10)
+export const abilityScores = [
+  { label: "Frontend Craft", stat: "STR", score: 9 },
+  { label: "AI / ML Magic", stat: "INT", score: 9 },
+  { label: "Backend & APIs", stat: "DEX", score: 7 },
+  { label: "Problem Solving", stat: "WIS", score: 8 },
+  { label: "Collaboration", stat: "CHA", score: 8 },
+]
+
+export const quickFacts = [
+  { label: "Education", value: "B.Tech CSE (AI & ML), SRMIST — CGPA 8.89" },
+  { label: "Currently", value: "Seeking SWE / Frontend / Full Stack internships" },
+  { label: "Languages", value: "English, Hindi, Telugu, Bengali, Assamese" },
+  { label: "Playstyle", value: "Solo-shipped 2 full-stack AI products, 7+ screens each" },
+]
+
 export const certifications = [
   "Google Cloud Gen AI Academy — APAC Edition, Cohort 2 (In Progress)",
   "NPTEL – Artificial Intelligence: Knowledge Representation",
