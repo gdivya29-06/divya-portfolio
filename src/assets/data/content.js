@@ -7,6 +7,7 @@ export const profile = {
   tagline: "CS (AI & ML) Student · AI-Powered Full Stack Developer",
   location: "Chennai, Tamil Nadu, India",
   email: "gummaladivya16@gmail.com",
+  phone: "+91 7635916542",
   github: "https://github.com/gdivya29-06",
   linkedin: "https://www.linkedin.com/in/gummala-divya-92388b371/",
   resumeUrl: "/portfolio/Divya_Resume.pdf",
