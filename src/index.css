@@ -1,8 +1,72 @@
 @import "tailwindcss";
 
-/* Design tokens (palette, fonts, game-ish theme) will be added
-   when we design the Hero section in the next step. */
+/* ============================================
+   GAME THEME — design tokens
+   Palette: cream base, light orange + light pink accents,
+   deep plum for contrast, gold for rewards, mint for XP/success.
+   ============================================ */
+@theme {
+  --color-cream: #fff8f1;
+  --color-cream-deep: #fef0e2;
+  --color-peach: #ffd9b8;
+  --color-orange: #ffa872;
+  --color-orange-deep: #ff8f4d;
+  --color-pink: #ffb8d1;
+  --color-pink-deep: #ff8fb3;
+  --color-plum: #3a2140;
+  --color-plum-deep: #2a1730;
+  --color-ink: #4a3350;
+  --color-gold: #ffc94a;
+  --color-mint: #7fe0a8;
+  --color-mint-deep: #4fc885;
+
+  --font-display: "Baloo 2", system-ui, sans-serif;
+  --font-body: "Nunito", system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
+  background: var(--color-cream);
+  color: var(--color-plum);
+  font-family: var(--font-body);
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Reusable game-y utility: pixel-corner card border */
+.pixel-border {
+  border-radius: 20px;
+  border: 3px solid var(--color-plum);
+  box-shadow: 6px 6px 0px 0px var(--color-plum);
+}
+
+/* Reusable: HUD-style stat chip */
+.stat-chip {
+  font-family: var(--font-mono);
+  letter-spacing: 0.02em;
+}
+
+::selection {
+  background: var(--color-pink);
+  color: var(--color-plum);
+}
+
+/* Visible keyboard focus (accessibility) */
+:focus-visible {
+  outline: 3px solid var(--color-plum);
+  outline-offset: 3px;
+  border-radius: 4px;
 }
