@@ -1,31 +1,86 @@
-# Divya's Portfolio 🎮
+# 🎮 Divya's Portfolio
 
-A gamified, RPG-themed portfolio built with React, Vite, and Tailwind CSS.
+> **Level 02 • AI-Powered Full Stack Developer**
 
-**Live site:** https://gdivya29-06.github.io/divya-portfolio/
+A gamified RPG-inspired portfolio that showcases my journey as a Computer Science (AI & ML) student through quests, skill trees, character stats, and real-world projects.
 
-## Sections
-- **Character Select** — Hero / intro
-- **Character Stats** — About me
-- **Skill Tree** — Technical skills
-- **Completed Quests** — Projects
-- **Journey** — Experience timeline
-- **Ready for the Next Quest?** — Contact
+🌐 **Live Website**
+https://gdivya29-06.github.io/divya-portfolio/
 
-## Tech stack
-- React 19 + Vite
+---
+
+## ✨ Features
+
+- 🎮 RPG-inspired UI and storytelling
+- 👤 Character Profile instead of a traditional hero section
+- 🌳 Interactive Skill Tree
+- 🏆 Quest-based project showcase
+- 🗺️ Timeline of my learning journey
+- 📱 Fully responsive design
+- ✨ Smooth animations with Framer Motion
+
+---
+
+## 🧩 Built With
+
+- React 19
+- Vite
 - Tailwind CSS v4
-- Framer Motion (animations)
-- Lucide (icons)
+- Framer Motion
+- Lucide React
 
-## Local development
+---
+
+## 📂 Sections
+
+- 🎮 Character Select
+- 📖 Character Stats
+- 🌳 Skill Tree
+- 🏆 Completed Quests
+- 🗺️ Journey
+- 📬 Ready for the Next Quest
+
+---
+
+## 🚀 Run Locally
+
 ```bash
 npm install
 npm run dev
 ```
 
-## Deployment
-Deployed to GitHub Pages via `gh-pages`:
+Build production:
+
+```bash
+npm run build
+```
+
+---
+
+## 🌍 Deployment
+
+Deployed using **GitHub Pages**.
+
 ```bash
 npm run deploy
 ```
+
+---
+
+## 👩‍💻 About Me
+
+I'm Divya, a Computer Science (AI & ML) student passionate about building AI-powered full-stack applications that solve real-world problems.
+
+Currently seeking **Frontend**, **Software Engineering**, and **Full Stack** internship opportunities.
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn
+- GitHub
+- Email
+
+---
+
+⭐ If you like this project, consider giving it a star!
